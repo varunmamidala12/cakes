@@ -1,0 +1,12 @@
+body{
+    background-image: url(PREV.jpg);
+    background-repeat: no-repeat;
+    background-size: 1400px 650px;
+}
+form{
+    border: solid;
+    width: 300px;
+    margin-left: 800px;
+    margin-top: 20px;
+    background-color: white;
+}

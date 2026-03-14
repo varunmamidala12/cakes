@@ -1,0 +1,11 @@
+a{
+    color: black;
+    front-size: 20px;
+}
+body{
+    background-image: url(loginbackground.avif);
+}
+form{
+    margin-bottom: 20px;
+    margin-left: 40px;
+}
